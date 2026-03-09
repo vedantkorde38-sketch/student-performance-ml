@@ -1,0 +1,1 @@
+print("Cursor is working with Python")

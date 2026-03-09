@@ -1,0 +1,20 @@
+# Student Performance Prediction - Configuration
+# Edit these if you change the dataset or model pipeline
+
+feature_columns:
+  - study_hours_per_day
+  - attendance_percentage
+  - previous_exam_score
+  - assignment_completion_rate
+  - internet_access
+  - parental_education_level
+  - extra_coaching_classes
+  - sleep_hours
+  - social_media_hours
+
+target_column: final_exam_score
+
+categories:
+  internet_access: [Yes, No]
+  parental_education_level: [None, School, Graduate, Postgraduate]
+  extra_coaching_classes: [Yes, No]
