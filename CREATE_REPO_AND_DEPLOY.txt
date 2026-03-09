@@ -1,0 +1,38 @@
+========================================
+DO THESE 3 STEPS (5 minutes total)
+========================================
+
+STEP 1: CREATE REPOSITORY ON GITHUB
+-----------------------------------
+1. Open: https://github.com/new
+2. Repository name: student-performance-ml
+3. Description: Student Performance Prediction System for India
+4. Select: Public
+5. Leave "Add a README" UNCHECKED
+6. Click: Create repository
+
+
+STEP 2: RUN DEPLOY_STEPS.BAT
+-----------------------------
+1. Double-click: DEPLOY_STEPS.bat (in this folder)
+2. When it asks, type your GitHub username (e.g. vedantkorde38-sketch)
+3. If asked for password: use a Personal Access Token
+   - GitHub > Settings > Developer settings > Personal access tokens
+   - Generate token with "repo" scope
+   - Paste token as password when Git asks
+
+
+STEP 3: DEPLOY ON STREAMLIT CLOUD
+----------------------------------
+1. Open: https://share.streamlit.io
+2. Sign in with GitHub
+3. Click: New app
+4. Repository: YOUR_USERNAME/student-performance-ml
+5. Branch: main
+6. Main file path: app.py
+7. Click: Deploy
+
+Wait 2-3 minutes. You get a URL like:
+   https://student-performance-ml-XXXXX.streamlit.app
+
+Share this link with your college friends - they can use it without installing anything!
